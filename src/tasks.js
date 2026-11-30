@@ -177,7 +177,7 @@ export const TASKS = [
     action:
       "Odmów jeden dziesiątek różańca, rozważając narodziny Jezusa. Pomyśl o tym, jak wielkim darem jest Boże Narodzenie — Bóg stał się jednym z nas.",
     quote:
-      '„Powiła swego pierworodnego Syna, owinęła Go w pieluszki i położyła w żłobie, gdyż nie było dla nich miejsca w gospodzie. Łk, 2, 1-7",
+      "„Powiła swego pierworodnego Syna, owinęła Go w pieluszki i położyła w żłobie, gdyż nie było dla nich miejsca w gospodzie. Łk, 2, 1-7",
   },
   {
     id: 13,
