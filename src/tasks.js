@@ -28,7 +28,7 @@ export const TASKS = [
     action:
       'Przeczytaj ten fragment i wyobraź sobie siebie jako jednego z pasterzy. Co byś poczuł, słysząc anielskie „Gloria in excelsis Deo"?',
     quote:
-      '„Chwała Bogu na wysokościach, a na ziemi pokój ludziom, w których sobie upodobał." — Łk 2:14',
+      '„Chwała Bogu na wysokości, a na ziemi pokój ludziom, których Bóg sobie upodobał." — Łk 2:14',
   },
   {
     id: 3,
@@ -43,7 +43,7 @@ export const TASKS = [
     action:
       "Przeczytaj ten fragment. Pomyśl o Józefie — jego ufności w obliczu niezrozumianego. Czy potrafisz zaufać Bogu w trudnych, niejasnych sytuacjach?",
     quote:
-      '„Józef obudził się ze snu i uczynił tak, jak mu polecił anioł Pański." — Mt 1:24',
+      '„Zbudziwszy się ze snu, Józef uczynił tak, jak mu polecił anioł Pański: wziął swoją Małżonkę do siebie" — Mt 1:24',
   },
   {
     id: 4,
@@ -57,7 +57,7 @@ export const TASKS = [
       "Hymn o Słowie, które stało się ciałem. Jeden z najpiękniejszych fragmentów całego Pisma Świętego — serce Adwentu.",
     action:
       'Przeczytaj powoli, może nawet na głos. Zatrzymaj się na wersecie „Słowo stało się ciałem i zamieszkało wśród nas." To jest sens całego Adwentu.',
-    quote: '„Słowo stało się ciałem i zamieszkało wśród nas." — J 1:14',
+    quote: '„A Słowo stało się ciałem i zamieszkało wśród nas." — J 1:14',
   },
   {
     id: 5,
@@ -87,7 +87,7 @@ export const TASKS = [
     action:
       "Przeczytaj ten fragment. Jakie dary przyniosłbyś Jezusowi? Ofiaruj Mu dziś coś konkretnego: czas, uwagę, dobry uczynek dla bliźniego.",
     quote:
-      '„I otworzywszy swe skarby, ofiarowali Mu dary: złoto, kadzidło i mirrę." — Mt 2:11',
+      '„...upadli na twarz i oddali Mu pokłon. I otworzywszy swe skarby, ofiarowali Mu dary: złoto, kadzidło i mirrę." — Mt 11:12',
   },
   {
     id: 7,
@@ -131,7 +131,7 @@ export const TASKS = [
     action:
       "Przeczytaj ten fragment i pomyśl o Zachariaszu, który zwątpił. Potem pomyśl o tym, jak Ty czasem wątpisz. Poproś Boga o wiarę większą niż twoja.",
     quote:
-      '„Sprawię, że wiele dzieci Izraela nawróci się do Pana, Boga ich." — Łk 1:16',
+      '„Będzie bowiem wielki w oczach Pana; wina i sycery pić nie będzie i już w łonie matki napełniony zostanie Duchem Świętym" — Łk 15:16',
   },
   {
     id: 10,
@@ -146,7 +146,7 @@ export const TASKS = [
     action:
       "Przeczytaj to proroctwo i pomyśl nad głębią Bożego planu. Jak wielki jest Bóg, który tak wszystko przygotowuje! Podziękuj Mu za to.",
     quote:
-      '„Albowiem Dziecię nam się narodziło, Syn został nam dany [...] Będą go nazywać: Książę Pokoju." — Iz 9:5',
+      '„Wielkie będzie Jego panowanie w pokoju bez granic na tronie Dawida i nad jego królestwem, które On utwierdzi i umocni prawem i sprawiedliwością, odtąd i na wieki" — Iz 6',
   },
 
   // ── RÓŻANIEC ───────────────────────────────────────────────────────────────
