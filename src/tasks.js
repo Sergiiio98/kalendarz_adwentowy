@@ -11,7 +11,7 @@ export const TASKS = [
     description:
       'Anioł Gabriel zwiastuje Maryi narodziny Syna Bożego. Maryja odpowiada pokorą i ufnością — jej „fiat" zmienia historię świata. Twoje zadanie, dowiedz się co oznacza "fiat"',
     action:
-      "Otwórz Pismo Święte (lub aplikację z Biblią) i przeczytaj ten fragment powoli. Zatrzymaj się na słowach Maryi. Co one mówią Tobie dziś?",
+      "Otwórz Pismo Święte, (lub aplikację z Biblią) i przeczytaj ten fragment powoli. Zatrzymaj się na słowach Maryi. Co one mówią Tobie dziś?",
     quote:
       '„Oto ja, służebnica Pańska, niech mi się stanie według twego słowa." — Łk 1:38',
   },
@@ -26,7 +26,7 @@ export const TASKS = [
     description:
       "Józef i Maryja przybywają do Betlejem. Jezus rodzi się w stajence, a aniołowie ogłaszają pasterzom radosną nowinę.",
     action:
-      'Otwórz Pismo Święte znajdź i przeczytaj ten fragment i wyobraź sobie siebie jako jednego z pasterzy. Co byś poczuł, słysząc anielskie „Gloria in excelsis Deo"?',
+      'Otwórz Pismo Święte, znajdź i przeczytaj ten fragment i wyobraź sobie siebie jako jednego z pasterzy. Co byś poczuł, słysząc anielskie „Gloria in excelsis Deo"?',
     quote:
       '„Chwała Bogu na wysokości, a na ziemi pokój ludziom, których Bóg sobie upodobał." — Łk 2:14',
   },
@@ -41,7 +41,7 @@ export const TASKS = [
     description:
       "Anioł Pański objawia się Józefowi we śnie i wyjaśnia tajemnicę poczęcia Maryi. Józef bez wahania ufa Bogu.",
     action:
-      "Otwórz Pismo Święte znajdź i przeczytaj ten fragment. Pomyśl o Józefie — jego ufności w obliczu niezrozumianego. Czy potrafisz zaufać Bogu w trudnych, niejasnych sytuacjach?",
+      "Otwórz Pismo Święte, znajdź i przeczytaj ten fragment. Pomyśl o Józefie — jego ufności w obliczu niezrozumianego. Czy potrafisz zaufać Bogu w trudnych, niejasnych sytuacjach?",
     quote:
       '„Zbudziwszy się ze snu, Józef uczynił tak, jak mu polecił anioł Pański: wziął swoją Małżonkę do siebie" — Mt 1:24',
   },
@@ -56,7 +56,7 @@ export const TASKS = [
     description:
       "Hymn o Słowie, które stało się ciałem. Jeden z najpiękniejszych fragmentów całego Pisma Świętego — serce Adwentu.",
     action:
-      'Otwórz Pismo Święte znajdź i przeczytaj ten fragment, przeczytaj powoli, może nawet na głos. Zatrzymaj się na wersecie „Słowo stało się ciałem i zamieszkało wśród nas." To jest sens całego Adwentu.',
+      'Otwórz Pismo Święte, znajdź i przeczytaj ten fragment, przeczytaj powoli, może nawet na głos. Zatrzymaj się na wersecie „Słowo stało się ciałem i zamieszkało wśród nas." To jest sens całego Adwentu.',
     quote: '„A Słowo stało się ciałem i zamieszkało wśród nas." — J 1:14',
   },
   {
@@ -70,7 +70,7 @@ export const TASKS = [
     description:
       "Maryja odwiedza Elżbietę. Jan Chrzciciel raduje się w łonie matki. Maryja śpiewa Magnificat — pieśń uwielbienia i nadziei.",
     action:
-      "Otwórz Pismo Święte znajdź i przeczytaj Magnificat (w. 46–55) powoli, jak modlitwę. Możesz ją odmówić jako własną pieśń uwielbienia za to, co Bóg zrobił w Twoim życiu.",
+      "Otwórz Pismo Święte, znajdź i przeczytaj Magnificat (w. 46–55) powoli, jak modlitwę. Możesz ją odmówić jako własną pieśń uwielbienia za to, co Bóg zrobił w Twoim życiu.",
     quote:
       '„Wielbi dusza moja Pana i raduje się duch mój w Bogu, moim Zbawcy." — Łk 1:46–47',
   },
@@ -78,16 +78,16 @@ export const TASKS = [
     id: 6,
     type: "gospel",
     icon: "📖",
-    color: "##7B1D1D",
+    color: "#7B1D1D",
     title: "Pokłon Mędrców",
     reference: "Mt 2:1–12",
     task: "Przeczytaj Ewangelię według Mateusza 2:1–12",
     description:
       "Trzej Mędrcy ze Wschodu podążają za gwiazdą, by oddać pokłon nowonarodzonemu Królowi. Dalecy przybysze szukają Boga usilniej niż ci, co mają Go blisko.",
     action:
-      "Otwórz Pismo Święte znajdź i przeczytaj ten fragment. Jakie dary przyniosłbyś Jezusowi? Ofiaruj Mu dziś coś konkretnego: czas, uwagę, dobry uczynek dla bliźniego.",
+      "Otwórz Pismo Święte, znajdź i przeczytaj ten fragment. Jakie dary przyniosłbyś Jezusowi? Ofiaruj Mu dziś coś konkretnego: czas, uwagę, dobry uczynek dla bliźniego.",
     quote:
-      '„...upadli na twarz i oddali Mu pokłon. I otworzywszy swe skarby, ofiarowali Mu dary: złoto, kadzidło i mirrę." — Mt 11:12',
+      '„...upadli na twarz i oddali Mu pokłon. I otworzywszy swe skarby, ofiarowali Mu dary: złoto, kadzidło i mirrę." — Mt 2:11',
   },
   {
     id: 7,
@@ -100,7 +100,7 @@ export const TASKS = [
     description:
       'Jan Chrzciciel przygotowuje drogi Pańskie, wzywając do nawrócenia. Adwent to czas „prostowania ścieżek" w naszym życiu.',
     action:
-      'Otwórz Pismo Święte znajdź, przeczytaj ten fragment i zastanów się: Co w moim życiu wymaga „wyprostowania"? Jaką „drogę" trzeba u mnie przygotować dla Pana?',
+      'Otwórz Pismo Święte, znajdź, przeczytaj ten fragment i zastanów się: Co w moim życiu wymaga „wyprostowania"? Jaką „drogę" trzeba u mnie przygotować dla Pana?',
     quote: '„Przygotujcie drogę Panu, prostujcie ścieżki dla Niego!" — Łk 3:4',
   },
   {
@@ -114,7 +114,7 @@ export const TASKS = [
     description:
       "Maryja i Józef przynoszą Jezusa do świątyni. Starzec Symeon — czekający całe życie — rozpoznaje w Dziecku zbawienie świata.",
     action:
-      "Otwórz Pismo Święte znajdź i przeczytaj pieśń Symeona (Nunc Dimittis, w. 29–32). To jeden z najpiękniejszych hymnów Kościoła. Pomodl się tymi słowami jako wyrazem własnego poddania się Bogu.",
+      "Otwórz Pismo Święte, znajdź i przeczytaj pieśń Symeona (Nunc Dimittis, w. 29–32). To jeden z najpiękniejszych hymnów Kościoła. Pomodl się tymi słowami jako wyrazem własnego poddania się Bogu.",
     quote:
       '„Moje oczy ujrzały Twoje zbawienie, które przygotowałeś wobec wszystkich narodów." — Łk 2:30–31',
   },
@@ -131,7 +131,7 @@ export const TASKS = [
     action:
       "Otwórz Pismo Święte znajdź, przeczytaj ten fragment i pomyśl o Zachariaszu, który zwątpił. Potem pomyśl o tym, jak Ty czasem wątpisz. Poproś Boga o wiarę większą niż twoja.",
     quote:
-      '„Będzie bowiem wielki w oczach Pana; wina i sycery pić nie będzie i już w łonie matki napełniony zostanie Duchem Świętym" — Łk 15:16',
+      '„Będzie bowiem wielki w oczach Pana; wina i sycery pić nie będzie i już w łonie matki napełniony zostanie Duchem Świętym" — Łk 1:15',
   },
   {
     id: 10,
@@ -144,9 +144,9 @@ export const TASKS = [
     description:
       "Izajasz przepowiada przyjście Mesjasza — Dziecka, które będzie Bogiem Mocnym, Ojcem Wieczności, Księciem Pokoju. Napisał to ponad 700 lat przed narodzinami Jezusa.",
     action:
-      "Otwórz Pismo Święte znajdź i przeczytaj to proroctwo i pomyśl nad głębią Bożego planu. Jak wielki jest Bóg, który tak wszystko przygotowuje! Podziękuj Mu za to.",
+      "Otwórz Pismo Święte, znajdź i przeczytaj to proroctwo i pomyśl nad głębią Bożego planu. Jak wielki jest Bóg, który tak wszystko przygotowuje! Podziękuj Mu za to.",
     quote:
-      '„Wielkie będzie Jego panowanie w pokoju bez granic na tronie Dawida i nad jego królestwem, które On utwierdzi i umocni prawem i sprawiedliwością, odtąd i na wieki" — Iz 6',
+      '„Wielkie będzie Jego panowanie w pokoju bez granic na tronie Dawida i nad jego królestwem, które On utwierdzi i umocni prawem i sprawiedliwością, odtąd i na wieki" — Iz 9:6',
   },
 
   // ── RÓŻANIEC ───────────────────────────────────────────────────────────────
@@ -177,7 +177,7 @@ export const TASKS = [
     action:
       "Odmów jeden dziesiątek różańca, rozważając narodziny Jezusa. Pomyśl o tym, jak wielkim darem jest Boże Narodzenie — Bóg stał się jednym z nas.",
     quote:
-      "„Powiła swego pierworodnego Syna, owinęła Go w pieluszki i położyła w żłobie, gdyż nie było dla nich miejsca w gospodzie. Łk, 2, 1-7",
+      "„Powiła swego pierworodnego Syna, owinęła Go w pieluszki i położyła w żłobie, gdyż nie było dla nich miejsca w gospodzie.” — Łk 2:7",
   },
   {
     id: 13,
@@ -338,7 +338,7 @@ export const TASKS = [
     color: "#4a1a2e",
     title: "Święty Franciszek z Asyżu",
     reference: "Poverello Boży (1181–1226)",
-    task: "Poczytaj o Franciszku i odśpiewaj Modlitwę o Pokój",
+    task: "Poczytaj o Franciszku i odmów Modlitwę o Pokój",
     description:
       'Franciszek z Asyżu — „biedaczyna Boży" — wyrzekł się bogactwa, by żyć Ewangelią. To on stworzył pierwszą szopkę betlejemską w 1223 roku!',
     action:
@@ -569,7 +569,7 @@ export const TASKS = [
     description:
       "Chrześcijańska miłość nie zna granic geograficznych. Na świecie toczą się wojny, miliony ludzi są w drodze bez domu. Modlitwa i choćby mały datek łączą nas z nimi.",
     action:
-      "Zainteresuj się dziś sytuacją ludzi cierpiących poza Polską — przeczytaj o konkretnym konflikcie lub kryzysie. Pomodl się za nich. Jeśli chcesz — wesprzyj dowolną organizację pomocową",
+      "Zainteresuj się dziś sytuacją ludzi cierpiących poza Polską — przeczytaj o konkretnym konflikcie lub kryzysie. Pomodl się za nich. Jeśli chcesz — wesprzyj dowolną organizację pomocową.",
     quote:
       '„Błogosławieni miłosierni, albowiem oni miłosierdzia dostąpią." — Mt 5:7',
   },
