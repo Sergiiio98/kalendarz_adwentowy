@@ -34,12 +34,24 @@ class SeededRandom {
 
 // ── Advent date calculation ──────────────────────────────────────────────────
 function getAdventDates(year) {
-  // Dec 1–24
-  return Array.from({ length: 24 }, (_, i) => {
-    const d = new Date(year, 11, i + 1)
-    d.setHours(0, 0, 0, 0)
-    return d
-  })
+  // Liturgical Advent: 1st Sunday of Advent (4th Sunday before Christmas) → Dec 24
+  const christmas = new Date(year, 11, 25)
+  const dow = christmas.getDay()
+  const daysToLastSunday = dow === 0 ? 7 : dow
+  const lastSunday = new Date(christmas)
+  lastSunday.setDate(christmas.getDate() - daysToLastSunday)
+  const adventStart = new Date(lastSunday)
+  adventStart.setDate(lastSunday.getDate() - 21)
+
+  const adventEnd = new Date(year, 11, 24)
+  const days = []
+  const d = new Date(adventStart)
+  d.setHours(0, 0, 0, 0)
+  while (d <= adventEnd) {
+    days.push(new Date(d))
+    d.setDate(d.getDate() + 1)
+  }
+  return days
 }
 
 function formatDate(date) {
