@@ -26,7 +26,7 @@ export const TASKS = [
     description:
       "Józef i Maryja przybywają do Betlejem. Jezus rodzi się w stajence, a aniołowie ogłaszają pasterzom radosną nowinę.",
     action:
-      'Przeczytaj ten fragment i wyobraź sobie siebie jako jednego z pasterzy. Co byś poczuł, słysząc anielskie „Gloria in excelsis Deo"?',
+      'Otwórz Pismo Święte znajdź i przeczytaj ten fragment i wyobraź sobie siebie jako jednego z pasterzy. Co byś poczuł, słysząc anielskie „Gloria in excelsis Deo"?',
     quote:
       '„Chwała Bogu na wysokości, a na ziemi pokój ludziom, których Bóg sobie upodobał." — Łk 2:14',
   },
@@ -41,7 +41,7 @@ export const TASKS = [
     description:
       "Anioł Pański objawia się Józefowi we śnie i wyjaśnia tajemnicę poczęcia Maryi. Józef bez wahania ufa Bogu.",
     action:
-      "Przeczytaj ten fragment. Pomyśl o Józefie — jego ufności w obliczu niezrozumianego. Czy potrafisz zaufać Bogu w trudnych, niejasnych sytuacjach?",
+      "Otwórz Pismo Święte znajdź i przeczytaj ten fragment. Pomyśl o Józefie — jego ufności w obliczu niezrozumianego. Czy potrafisz zaufać Bogu w trudnych, niejasnych sytuacjach?",
     quote:
       '„Zbudziwszy się ze snu, Józef uczynił tak, jak mu polecił anioł Pański: wziął swoją Małżonkę do siebie" — Mt 1:24',
   },
@@ -56,7 +56,7 @@ export const TASKS = [
     description:
       "Hymn o Słowie, które stało się ciałem. Jeden z najpiękniejszych fragmentów całego Pisma Świętego — serce Adwentu.",
     action:
-      'Przeczytaj powoli, może nawet na głos. Zatrzymaj się na wersecie „Słowo stało się ciałem i zamieszkało wśród nas." To jest sens całego Adwentu.',
+      'Otwórz Pismo Święte znajdź i przeczytaj ten fragment, przeczytaj powoli, może nawet na głos. Zatrzymaj się na wersecie „Słowo stało się ciałem i zamieszkało wśród nas." To jest sens całego Adwentu.',
     quote: '„A Słowo stało się ciałem i zamieszkało wśród nas." — J 1:14',
   },
   {
@@ -70,7 +70,7 @@ export const TASKS = [
     description:
       "Maryja odwiedza Elżbietę. Jan Chrzciciel raduje się w łonie matki. Maryja śpiewa Magnificat — pieśń uwielbienia i nadziei.",
     action:
-      "Przeczytaj Magnificat (w. 46–55) powoli, jak modlitwę. Możesz ją odmówić jako własną pieśń uwielbienia za to, co Bóg zrobił w Twoim życiu.",
+      "Otwórz Pismo Święte znajdź i przeczytaj Magnificat (w. 46–55) powoli, jak modlitwę. Możesz ją odmówić jako własną pieśń uwielbienia za to, co Bóg zrobił w Twoim życiu.",
     quote:
       '„Wielbi dusza moja Pana i raduje się duch mój w Bogu, moim Zbawcy." — Łk 1:46–47',
   },
@@ -85,7 +85,7 @@ export const TASKS = [
     description:
       "Trzej Mędrcy ze Wschodu podążają za gwiazdą, by oddać pokłon nowonarodzonemu Królowi. Dalecy przybysze szukają Boga usilniej niż ci, co mają Go blisko.",
     action:
-      "Przeczytaj ten fragment. Jakie dary przyniosłbyś Jezusowi? Ofiaruj Mu dziś coś konkretnego: czas, uwagę, dobry uczynek dla bliźniego.",
+      "Otwórz Pismo Święte znajdź i przeczytaj ten fragment. Jakie dary przyniosłbyś Jezusowi? Ofiaruj Mu dziś coś konkretnego: czas, uwagę, dobry uczynek dla bliźniego.",
     quote:
       '„...upadli na twarz i oddali Mu pokłon. I otworzywszy swe skarby, ofiarowali Mu dary: złoto, kadzidło i mirrę." — Mt 11:12',
   },
@@ -100,7 +100,7 @@ export const TASKS = [
     description:
       'Jan Chrzciciel przygotowuje drogi Pańskie, wzywając do nawrócenia. Adwent to czas „prostowania ścieżek" w naszym życiu.',
     action:
-      'Przeczytaj ten fragment i zastanów się: Co w moim życiu wymaga „wyprostowania"? Jaką „drogę" trzeba u mnie przygotować dla Pana?',
+      'Otwórz Pismo Święte znajdź, przeczytaj ten fragment i zastanów się: Co w moim życiu wymaga „wyprostowania"? Jaką „drogę" trzeba u mnie przygotować dla Pana?',
     quote: '„Przygotujcie drogę Panu, prostujcie ścieżki dla Niego!" — Łk 3:4',
   },
   {
@@ -114,7 +114,7 @@ export const TASKS = [
     description:
       "Maryja i Józef przynoszą Jezusa do świątyni. Starzec Symeon — czekający całe życie — rozpoznaje w Dziecku zbawienie świata.",
     action:
-      "Przeczytaj pieśń Symeona (Nunc Dimittis, w. 29–32). To jeden z najpiękniejszych hymnów Kościoła. Pomodl się tymi słowami jako wyrazem własnego poddania się Bogu.",
+      "Otwórz Pismo Święte znajdź i przeczytaj pieśń Symeona (Nunc Dimittis, w. 29–32). To jeden z najpiękniejszych hymnów Kościoła. Pomodl się tymi słowami jako wyrazem własnego poddania się Bogu.",
     quote:
       '„Moje oczy ujrzały Twoje zbawienie, które przygotowałeś wobec wszystkich narodów." — Łk 2:30–31',
   },
@@ -129,7 +129,7 @@ export const TASKS = [
     description:
       "Archanioł Gabriel zwiastuje Zachariaszowi narodziny Jana. Historia wiary — i jej próby — w starości.",
     action:
-      "Przeczytaj ten fragment i pomyśl o Zachariaszu, który zwątpił. Potem pomyśl o tym, jak Ty czasem wątpisz. Poproś Boga o wiarę większą niż twoja.",
+      "Otwórz Pismo Święte znajdź, przeczytaj ten fragment i pomyśl o Zachariaszu, który zwątpił. Potem pomyśl o tym, jak Ty czasem wątpisz. Poproś Boga o wiarę większą niż twoja.",
     quote:
       '„Będzie bowiem wielki w oczach Pana; wina i sycery pić nie będzie i już w łonie matki napełniony zostanie Duchem Świętym" — Łk 15:16',
   },
@@ -144,7 +144,7 @@ export const TASKS = [
     description:
       "Izajasz przepowiada przyjście Mesjasza — Dziecka, które będzie Bogiem Mocnym, Ojcem Wieczności, Księciem Pokoju. Napisał to ponad 700 lat przed narodzinami Jezusa.",
     action:
-      "Przeczytaj to proroctwo i pomyśl nad głębią Bożego planu. Jak wielki jest Bóg, który tak wszystko przygotowuje! Podziękuj Mu za to.",
+      "Otwórz Pismo Święte znajdź i przeczytaj to proroctwo i pomyśl nad głębią Bożego planu. Jak wielki jest Bóg, który tak wszystko przygotowuje! Podziękuj Mu za to.",
     quote:
       '„Wielkie będzie Jego panowanie w pokoju bez granic na tronie Dawida i nad jego królestwem, które On utwierdzi i umocni prawem i sprawiedliwością, odtąd i na wieki" — Iz 6',
   },
