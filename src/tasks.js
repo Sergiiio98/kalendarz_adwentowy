@@ -383,14 +383,14 @@ export const TASKS = [
     icon: "🎵",
     color: "#2a3a1a",
     title: "Psalm 27",
-    reference: '„Pan światłem moim i zbawieniem"',
+    reference: '„Pan światłem i zbawieniem moim"',
     task: "Pomódl się Psalmem 27",
     description:
-      '„Pan światłem moim i zbawieniem moim — kogo się będę lękał?" — jeden z najpiękniejszych psalmów adwentowych, pełen ufności i nadziei nawet pośród ciemności.',
+      '„Pan światłem moim i zbawieniem moim — kogo się będę lękał?" — jeden z najpiękniejszych psalmów adwentowych, pełen ufności.',
     action:
       "Przeczytaj cały Psalm 27 powoli. Następnie odmów go jako własną modlitwę. Możesz też wybrać jeden werset i przez cały dzień wracać do niego w sercu.",
     quote:
-      '„Pan jest światłem i zbawieniem moim, kogo się będę lękał?" — Ps 27:1',
+      '„Pan jest światłem i zbawieniem moim, kogóż mam się lękać?" — Ps 27:1',
   },
   {
     id: 27,
@@ -516,7 +516,7 @@ export const TASKS = [
     description:
       "Miłość bliźniego nie potrzebuje instrukcji — potrzebuje otwartych oczu i gotowego serca. Patrz wokół siebie. Na pewno zobaczysz kogoś lub coś, co prosi o pomoc.",
     action:
-      "Przez cały dzień bądź uważny na potrzeby ludzi wokół Ciebie. Nie planuj z góry — po prostu reaguj. Może to być pomoc sąsiadce z torbami, ustąpienie miejsca, uśmiech w trudnej chwili, anonimowy datek, napisanie listu do kogoś zapomnianego. Wieczorem zanotuj, co zrobiłeś.",
+      "Przez cały dzień bądź uważny na potrzeby ludzi wokół Ciebie. Nie planuj z góry — po prostu reaguj. Może to być pomoc sąsiadce z torbami, ustąpienie miejsca, uśmiech w trudnej chwili, anonimowy datek.",
     quote: '„Miłość bliźniego jest wypełnieniem Prawa." — Rz 13:10',
   },
   {
@@ -569,7 +569,7 @@ export const TASKS = [
     description:
       "Chrześcijańska miłość nie zna granic geograficznych. Na świecie toczą się wojny, miliony ludzi są w drodze bez domu. Modlitwa i choćby mały datek łączą nas z nimi.",
     action:
-      "Zainteresuj się dziś sytuacją ludzi cierpiących poza Polską — przeczytaj o konkretnym konflikcie lub kryzysie. Pomodl się za nich. Jeśli chcesz — wesprzyj dowolną organizację pomocową. Sam zdecydujesz, ile i komu.",
+      "Zainteresuj się dziś sytuacją ludzi cierpiących poza Polską — przeczytaj o konkretnym konflikcie lub kryzysie. Pomodl się za nich. Jeśli chcesz — wesprzyj dowolną organizację pomocową",
     quote:
       '„Błogosławieni miłosierni, albowiem oni miłosierdzia dostąpią." — Mt 5:7',
   },
@@ -583,7 +583,7 @@ export const TASKS = [
     description:
       "Zbliżają się święta — czas prezentów. Możemy kupować kolejne rzeczy, ale możemy też sprawić, żeby nasz gest radości był jednocześnie gestem miłości dla potrzebujących.",
     action:
-      "Pomyśl o prezentach, które planujesz kupić. Czy jeden z nich możesz zastąpić lub uzupełnić czymś, co pomaga innym? Pomysły: datek w imieniu bliskiej osoby, paczka dla rodziny w potrzebie, zakup od organizacji wspierającej ubogich rzemieślników. Sam zdecydujesz.",
+      "Pomyśl o prezentach, które planujesz kupić. Czy jeden z nich możesz zastąpić lub uzupełnić czymś, co pomaga innym? Pomysły: datek w imieniu bliskiej osoby, paczka dla rodziny w potrzebie, zakup od organizacji wspierającej ubogich. Sam zdecydujesz.",
     quote: '„Lepiej dawać, niż brać." — Dz 20:35',
   },
   {
