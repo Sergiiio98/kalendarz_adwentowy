@@ -9,7 +9,7 @@ export const TASKS = [
     reference: "Łk 1:26–38",
     task: "Przeczytaj Ewangelię według Łukasza 1:26–38",
     description:
-      'Anioł Gabriel zwiastuje Maryi narodziny Syna Bożego. Maryja odpowiada pokorą i ufnością — jej „fiat" zmienia historię świata.',
+      'Anioł Gabriel zwiastuje Maryi narodziny Syna Bożego. Maryja odpowiada pokorą i ufnością — jej „fiat" zmienia historię świata. Twoje zadanie, dowiedz się co oznacza "fiat"',
     action:
       "Otwórz Pismo Święte (lub aplikację z Biblią) i przeczytaj ten fragment powoli. Zatrzymaj się na słowach Maryi. Co one mówią Tobie dziś?",
     quote:
@@ -159,7 +159,7 @@ export const TASKS = [
     reference: "1. Tajemnica Radosna: Zwiastowanie",
     task: "Odmów dziesiątek różańca — rozważając Zwiastowanie",
     description:
-      'Pierwsza tajemnica radosna: Anioł Gabriel zwiastuje Maryi, że pocznie Syna Bożego. Maryja odpowiada pokorą i „fiat".',
+      'Pierwsza tajemnica radosna: Anioł Gabriel zwiastuje Maryi, że pocznie Syna Bożego. Maryja odpowiada pokorą i „fiat". Twoje zadanie, dowiedz się co oznacza zwrot zawarty w cudzysłów',
     action:
       "Odmów jeden dziesiątek różańca: 1× Ojcze Nasz, 10× Zdrowaś Maryjo, 1× Chwała Ojcu. Podczas modlitwy rozważaj scenę Zwiastowania i pokorę Maryi.",
     quote: '„Zdrowaś, Maryjo, łaski pełna, Pan z Tobą."',
@@ -177,7 +177,7 @@ export const TASKS = [
     action:
       "Odmów jeden dziesiątek różańca, rozważając narodziny Jezusa. Pomyśl o tym, jak wielkim darem jest Boże Narodzenie — Bóg stał się jednym z nas.",
     quote:
-      '„I zrodziła swojego pierworodnego Syna, owinęła Go w pieluszki i położyła w żłobie." — Łk 2:7',
+      '„Powiła swego pierworodnego Syna, owinęła Go w pieluszki i położyła w żłobie, gdyż nie było dla nich miejsca w gospodzie. Łk, 2, 1-7",
   },
   {
     id: 13,
@@ -192,7 +192,7 @@ export const TASKS = [
     action:
       "Znajdź 20–30 minut spokojnego czasu. Odmów cały różaniec tajemnic radosnych, łącząc modlitwę z rozważaniem każdej tajemnicy.",
     quote:
-      '„Różaniec jest modlitwą całego chrześcijańskiego ludu." — bł. Jan Paweł II',
+      '„Różaniec jest to modlitwa, którą bardzo ukochałem." — św. Jan Paweł II',
   },
   {
     id: 14,
@@ -205,9 +205,9 @@ export const TASKS = [
     description:
       "Maryja, Królowa Pokoju, prosi nas o modlitwę różańcową. W świecie pełnym konfliktów, nasza modlitwa ma prawdziwą moc.",
     action:
-      "Odmów jeden dziesiątek z intencją: za pokój między narodami, za zakończenie wojen, za pojednanie między ludźmi. Pamiętaj konkretnie o toczących się wojnach.",
+      "Odmów jeden dziesiątek z intencją: za pokój między narodami, za zakończenie wojen, za pojednanie między ludźmi.",
     quote:
-      '„Jedynie przez różaniec i Niepokalane Serce Maryi można ocalić świat." — Fatima 1917',
+      '„Odmawiajcie codziennie różaniec, aby uzyskać pokój dla świata i koniec wojny!" — Fatima',
   },
   {
     id: 15,
@@ -325,7 +325,7 @@ export const TASKS = [
     reference: "Doktor Kościoła (1542–1591)",
     task: "Poczytaj o Świętym Janie od Krzyża",
     description:
-      'Wielki mistyk i reformator Karmelu. Autor „Nocy ciemnej duszy" — opisu duchowego oczyszczenia, przez które Bóg prowadzi duszę do zjednoczenia z Sobą.',
+      'Wielki mistyk i reformator Karmelu. Autor „Ciemna noc duszy" — opisu duchowego oczyszczenia, przez które Bóg prowadzi duszę do zjednoczenia z Sobą.',
     action:
       'Poczytaj o świętym Janie od Krzyża. Potem pomyśl o „ciemnych nocach" w Twoim własnym życiu — momentach, gdy Bóg wydawał się nieobecny. Czy były one w rzeczywistości oczyszczeniem?',
     quote:
@@ -351,15 +351,15 @@ export const TASKS = [
     type: "saint",
     icon: "🌹",
     color: "#4a1a2e",
-    title: "Błogosławiony Karol de Foucauld",
+    title: "Święty Karol de Foucauld",
     reference: "Pustelnik Sahary (1858–1916)",
-    task: "Poczytaj o Błogosławionym Karolu de Foucauld",
+    task: "Poczytaj o Błogosławionym św. Karolu de Foucauld",
     description:
       "Oficer francuski, który po nawróceniu stał się mnichem i pustelnikiem na Saharze. Żył wśród Tuaregów nie nawracając — lecz po prostu będąc. Beatyfikowany w 2005 r.",
     action:
-      'Poczytaj o Karolu de Foucauld. Pomyśl o jego haśle — „naśladowanie ukrytego życia w Nazarecie". Przez cały dzień pytaj siebie: „Co by w tej sytuacji zrobił Jezus?"',
+      'Poczytaj o św. Karolu de Foucauld. Pomyśl o jego haśle — „naśladowanie ukrytego życia w Nazarecie". Przez cały dzień pytaj siebie: „Co by w tej sytuacji zrobił Jezus?"',
     quote:
-      '„Żyj tak, jakbyś miał umrzeć dziś jako świadek Chrystusa." — Karol de Foucauld',
+      '„Żyj tak, jakbyś miał umrzeć dziś jako świadek Chrystusa." — św. Karol de Foucauld',
   },
   {
     id: 25,
