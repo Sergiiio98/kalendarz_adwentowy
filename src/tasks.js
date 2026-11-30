@@ -101,7 +101,7 @@ export const TASKS = [
       'Jan Chrzciciel przygotowuje drogi Pańskie, wzywając do nawrócenia. Adwent to czas „prostowania ścieżek" w naszym życiu.',
     action:
       'Przeczytaj ten fragment i zastanów się: Co w moim życiu wymaga „wyprostowania"? Jaką „drogę" trzeba u mnie przygotować dla Pana?',
-    quote: '„Przygotujcie drogę Pańską, prostujcie ścieżki Jego!" — Łk 3:4',
+    quote: '„Przygotujcie drogę Panu, prostujcie ścieżki dla Niego!" — Łk 3:4',
   },
   {
     id: 8,
